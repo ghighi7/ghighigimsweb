@@ -1,0 +1,177 @@
+/* ================== RESET ================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5, #f43b47, #453a94);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+  position: relative;
+}
+
+@keyframes gradientBG {
+  0%,100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+main {
+  background: #fff;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 500px;
+  padding: 40px 30px;
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+  text-align: center;
+  z-index: 1;
+}
+
+h2 {
+  margin-bottom: 30px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.input-field {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-field input {
+  width: 100%;
+  padding: 12px 40px;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  background: transparent;
+}
+
+.input-field i {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+}
+
+.forgot {
+  display: block;
+  text-align: right;
+  margin: -10px 0 20px;
+  font-size: 12px;
+  color: #888;
+  text-decoration: none;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(to right, #36d1dc, #5b86e5, #f43b47);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover { opacity: 0.9; }
+
+.social-login p {
+  font-size: 13px;
+  margin: 20px 0 10px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-icons a {
+  color: white;
+  width: 40px;
+  height: 40px;
+  background: #333;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.signup-link {
+  margin-top: 30px;
+  font-size: 13px;
+}
+
+.signup-link a {
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.tarif-table {
+  margin-top: 40px;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+.tarif-table th, .tarif-table td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.tarif-table th {
+  background-color: #f3f3f3;
+  font-weight: bold;
+}
+
+.watermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-45deg);
+  font-size: 120px;
+  color: rgba(255, 204, 0, 0.3);
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+  z-index: 0;
+  pointer-events: none;
+}
+
+footer {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  font-style: italic;
+  font-size: 10px;
+  color: #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  main { padding: 20px; max-width: 90%; }
+  .watermark { font-size: 80px; }
+  .tarif-table th, .tarif-table td { font-size: 14px; }
+  .login-btn { font-size: 14px; }
+}
+
+@media (min-width: 1200px) {
+  .watermark { font-size: 180px; }
+  .tarif-table th, .tarif-table td { font-size: 18px; }
+  main { width: 50%; }
+}
